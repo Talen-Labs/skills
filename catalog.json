@@ -1,0 +1,209 @@
+{
+  "source": "Talen-Labs/talen-api-skill",
+  "commit": "9e59cdedb7d80758830df5d69f55de263dab4f62",
+  "core_sha256": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+  "skills": [
+    {
+      "slug": "talenlabs",
+      "title": "TalenLabs",
+      "version": "1.0.2",
+      "description": "通过 TalenLabs 实时目录调用工具怪 API 和官网创作者工具，获取公开作品、评论、字幕、博主数据、热点与天气，查询用量和任务状态。适用于分析链接、搜索选题、获取数据及查询接口。",
+      "english": "Discover and run TalenLabs tools for public posts, comments, creators, trends, subtitles and weather. Check live prices and use trial points or your own account.",
+      "archive_sha256": "30602f2d9e97d6a1e351bd4e3c80067067e992647c72d8eee5c1b3fa93ce0909",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "526761e7319f7418f7a612b813875d2401e1b512fa63571656c7c4c8994ab628",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "references/protocols.md": "172c44a3c4e1fa8c5d2e8cb3f6336b68542252c5ce832a201dbbca65e4fe7ca0",
+        "references/routing.md": "4ad385fd48f15f8eb1eaa775eeaa9af0bb0e0adb30bd43c65741787a25a6b82b",
+        "references/transcription.md": "5a341e0384d16d57e07ae2c71a00ff2dda4421c3e3859fc9627456468f2b7c1d",
+        "references/website.md": "a3a26a3c0f0ae70f90c53334d69b1436029fab6357ba5152b9d7197cdb629c60",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/estimate-transcript.mjs": "ff9231041fef37d266b1a6967b7df5c07688e8db2ce3eaf92fd49c6ee5f72008"
+      }
+    },
+    {
+      "slug": "social-comment-insight-pro",
+      "title": "社媒评论洞察",
+      "version": "1.2.2",
+      "description": "用工具怪 API 查询小红书笔记、抖音和 B 站公开作品，获取评论、分析用户痛点、提炼选题，并可按需提取抖音口播或写入飞书多维表格。也支持直接分析用户粘贴的评论。",
+      "english": "Find public posts, analyze comments and extract content ideas. Installation and analysis of supplied text are free. Eligible devices receive introductory points without registration. Live queries use TalenLabs plan rates. Use a personal API key to share account points.",
+      "archive_sha256": "bd788eb12abd6d4f2364b0b9907698e820780636c51464e68b38b6b8b5dfa554",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "739cd02d9aa029dcbc72579c4fc090b3b58c2e6d91222a4ecf4507901dbf03cd",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "references/feishu.md": "792838a1883a3a5541df4d93352ad2de85259eb8c917cc6b7c72a70774c4cdca",
+        "scripts/analyze.py": "f470b3b9e021867f1eef74e864ca373b2444d05075bb98f5451c265f4f6b7dc8",
+        "scripts/check-link.mjs": "1651c447c731f4f9f275659f9a66ae7eb64580d01bc23241e937f89aeb58402b",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/feishu.py": "51d2dc429b00811fc5acb9c0366a5880a4ac6d7f7cfa1e26816bebf30ed7dca4"
+      }
+    },
+    {
+      "slug": "talen-account-benchmark",
+      "title": "短视频账号诊断与对标分析",
+      "version": "1.0.0",
+      "description": "输入抖音主页，比对自己和同行的更新频率、点赞中位数和高互动作品，找出下一条值得试的选题。",
+      "english": "Compare posting cadence, typical likes and standout posts across public Douyin creator profiles or local exports.",
+      "archive_sha256": "4059052acd942a84f85d485c18218313f08f0682a824bbaea12c5d3a98488501",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "c5015b86dd2d4b48acb45a986a9a23232d84884782ca834dda23639fd53b6651",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/benchmark.mjs": "0e9fb859300b194e91f3f829a6658c433e6039d57a7f21b3f997070a66fbdcd6",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f"
+      }
+    },
+    {
+      "slug": "talen-bili-learning",
+      "title": "视频总结与时间戳笔记",
+      "version": "1.0.0",
+      "description": "把 B站有公开字幕的视频、网课或本地字幕整理成分段总结、时间戳笔记和复习卡片，可跳回对应分集。",
+      "english": "Summarize Bilibili courses with public captions or study local transcripts. Create timestamped notes, chapter links and review cards.",
+      "archive_sha256": "f79e442dbeb6feda401f01544a87425ab2e006dc7777858353bac224293afd1a",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "09269883b5bca6a50e2d8aca9da29bee71238726da788170a8a58fa415c64228",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/timeline.mjs": "8ec4d2a5ea8274febfcb1129db21c470938618cfd1927891cda131aeed2205ca"
+      }
+    },
+    {
+      "slug": "talen-channels-research",
+      "title": "爆款视频搜索与同行分析",
+      "version": "1.0.0",
+      "description": "按关键词搜索微信视频号，整理同行标题与选题。按需查作品详情，筛选高赞短视频、比较点赞中位数。",
+      "english": "Search WeChat Channels by topic, filter videos by likes and compare creator medians within the returned sample.",
+      "archive_sha256": "2ee310c31b470a005339ca795669240343b06a36f440323212bbe2b8def5f159",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "6c97196d5aad25da27f83547f77f8e3c4e17a900499b66ca7d5fd0dc6d42ced0",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/benchmark.mjs": "2d77bad7bc7e55f597b832affb9f340ab43808392943e2c73ac0495b185c4bb2",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f"
+      }
+    },
+    {
+      "slug": "talen-creator-budget",
+      "title": "达人报价与投放比价",
+      "version": "1.0.3",
+      "description": "比较小红书商业合作博主的图文和视频报价，按阅读中位数估算千次阅读成本，筛出预算内达人。",
+      "english": "Compare creator quotes, median reads and budget fit using public Xiaohongshu commercial profiles.",
+      "archive_sha256": "aabd409937d60104fdadb149ee3c9dda986ab22cd4d8257e4cac4231f06ea261",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "42b393518406656ad0122bc13a805ebca3b653f3e6862ab789380d41dad51215",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/compare.mjs": "f509a54691d27a02c2603ed17fad626804f8e3cf57f80e7ef66ba89a43e9f283"
+      }
+    },
+    {
+      "slug": "talen-douyin-radar",
+      "title": "抖音低粉爆款选题",
+      "version": "1.0.2",
+      "description": "按关键词和粉丝上限找抖音高播放作品，对比赞播比和涨粉数，附原链接和选题。",
+      "english": "Find breakout Douyin posts by topic, time window and follower ceiling, then compare views and engagement with source links.",
+      "archive_sha256": "202fe2f7223d000c884d215e7ed9d14a2e804018295a2a07dc576b15f3420361",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "b541d03fee5f11175d245f3d5b1c1ca0974d186e9b4ab2b6f46173999eb1fe76",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/rank.mjs": "62b45d6d200a808313a2f00cce86b6206b830aafb23efb34ca18be295c7fe33f"
+      }
+    },
+    {
+      "slug": "talen-global-video",
+      "title": "出海短视频搜索与选题",
+      "version": "1.0.0",
+      "description": "搜索 TikTok 和 YouTube 商品视频，比较教程、测评和开箱选题，附原链接和拍摄建议。",
+      "english": "Search TikTok and YouTube by product or niche, compare title angles and plan original videos with source examples.",
+      "archive_sha256": "35aefd742c2c780498b2630e3d83bed8ddccdae0042d056126af3d3df0a54b94",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "7a0d84ad2ee2a54a72e4d109b30096d6214db16b2fcb5e028bef0bc2aa771269",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/topics.mjs": "849326871454e21950c1e17ef80d151c4890ee7eeec88c3dc07b61cd63c07cfc"
+      }
+    },
+    {
+      "slug": "talen-hot-digest",
+      "title": "今日热搜榜与热点日报",
+      "version": "1.0.0",
+      "description": "查抖音、微博、B站实时热搜，找出多个榜单都在讨论的话题，保留原榜排名和热度，生成今日热点日报。",
+      "english": "Check trending topics on Douyin, Weibo and Bilibili. Identify shared search terms and prepare a daily briefing with each source's rankings.",
+      "archive_sha256": "b3b0849d78236e222c01fd39adcacc324a764115152c5823e6617d311be2337f",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "a3bcf91efc94961a16823cd247fe449f092f5888fdab34844118ff87e7d2f0ea",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/digest.mjs": "67f7dfd434b4cce0583fa275bae7ecb9ed9afb45d48b1872bd98fae40cf9acbc"
+      }
+    },
+    {
+      "slug": "talen-live-scout",
+      "title": "直播带货达人筛选",
+      "version": "1.0.0",
+      "description": "按昵称或分页查小红书带货主播，用粉丝数、直播天数、场均观看人数筛选达人，整理合作候选和待核对名单。",
+      "english": "Find Xiaohongshu livestream creators by nickname or page, then filter by followers, live days and average viewers.",
+      "archive_sha256": "0b7b0ddc016f7b5e4b3771d64b2afeadee9ecc17bd11b627e73833019c661874",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "598eca49b80226ca23cb39acab2d3031ea131feb861b62536b06ffa3457a0807",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/scout.mjs": "7736f9329bb9efa0c45870e6bc933a5a0f546adf165b71ef02e42ec2f36872e9"
+      }
+    },
+    {
+      "slug": "talen-media-report",
+      "title": "新媒体数据日报与周报",
+      "version": "1.0.0",
+      "description": "批量查抖音作品的播放、点赞和分享。对比两次数据，整理增量、异常和待补查作品，生成运营日报或周报。",
+      "english": "Compare two snapshots of Douyin video metrics by video ID. Report changes, missing records and declines for a daily or weekly review.",
+      "archive_sha256": "db57b8f6ecb2b4fcd7778fc09c90f9154a6ab1575b369015f299e425d63488bf",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "22cb105e89a57d28f3dd494e64ab627114e9736d67828bd5a41044c65fb00b5d",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/delta.mjs": "65e8b2896f0fb3b7a1d8e9ad5071fb1761f4814bb65b497214d5f8816a8ab5f9"
+      }
+    },
+    {
+      "slug": "talen-subtitle-kit",
+      "title": "视频转文字与字幕整理",
+      "version": "1.0.2",
+      "description": "提取抖音、小红书视频口播或 B 站已有字幕。有时间轴时可导出 SRT，只有文字时输出逐字稿。",
+      "english": "Extract spoken text and existing subtitles from Douyin, Xiaohongshu and Bilibili. Format a transcript and an SRT file with original timing.",
+      "archive_sha256": "662125f11de196c8060d16586f7e4c42ccd6dd045db2c1bc852edc0db93f7bdd",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "9f58168120ae67796c41a76c80f45da01c7ed183e296c0b47a858cb5f9594f74",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/subtitles.mjs": "e37854cc762d97e8684ce3ee9cdd14db88f77e869ec696335b304e1dec379b04"
+      }
+    },
+    {
+      "slug": "talen-xhs-keywords",
+      "title": "关键词挖掘与笔记SEO",
+      "version": "1.0.0",
+      "description": "挖掘小红书下拉词和长尾关键词，对比搜索指数、笔记数，按搜索意图给出笔记标题建议。",
+      "english": "Group Xiaohongshu autocomplete terms by intent, compare search indices and note counts, and suggest relevant titles.",
+      "archive_sha256": "94115280a6617c17b0a85c16ad307cfad0649b14a0e2d82af85a07d44f0f6f13",
+      "files": {
+        "LICENSE": "b276d569f0754870535d4267f2a27ba0d999aaca03ee116d5feb7cb44907788b",
+        "SKILL.md": "3255660baadddfa63ce178701e8e603b215a61c96d676434b4fbb1e5593604a2",
+        "references/billing.md": "a510cdd64b82b31735bfa9ff319c6b7fc6b9d03285aaf593d2e49e239d6e3f76",
+        "scripts/cli.mjs": "e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f",
+        "scripts/keywords.mjs": "fea17be2d889f1100977c3dc385b973abb357c8a6fa1d7228f322c829703abe6"
+      }
+    }
+  ]
+}

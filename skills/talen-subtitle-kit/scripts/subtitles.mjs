@@ -1,0 +1,15 @@
+import {readFileSync} from 'node:fs';
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+const [file,dir]=process.argv.slice(2);
+const raw=readFileSync(file,'utf8').replace(/^\uFEFF/,'').trim();
+const data=raw.startsWith('{')?JSON.parse(raw):{srt:raw};
+const item=data.result??data.output??data;
+const srt=typeof item.srt==='string'?item.srt.trim():'';
+if(srt&&!/\d\d:\d\d:\d\d[,.]\d{3}\s*-->/.test(srt))throw Error('没有有效字幕时间轴');
+const text=String(item.text||item.transcript||srt.split(/\r?\n\s*\r?\n/).map(b=>{const a=b.split(/\r?\n/),i=a.findIndex(x=>x.includes('-->'));return i<0?'':a.slice(i+1).join(' ')}).filter(Boolean).join('\n')).trim();
+if(!text)throw Error('没有可用正文，请检查任务状态');
+mkdirSync(dir);
+writeFileSync(join(dir,'逐字稿.txt'),text+'\n',{flag:'wx'});
+if(srt)writeFileSync(join(dir,'字幕.srt'),srt+'\n',{flag:'wx'});
+console.log(srt?'已输出逐字稿和字幕':'仅有逐字稿');
