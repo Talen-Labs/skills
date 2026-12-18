@@ -2,14 +2,7 @@
 
 把社媒链接、关键词和已有数据整理成可核对的评论分析、视频笔记、选题清单和运营报表。可安装通用版，也可以只选一项任务。
 
-[品牌官网](https://www.talenlabs.com/) · [创作者网页工具](https://api.talenlabs.com/api-hub/creator-tools) · [接入指南](https://api.talenlabs.com/api-hub/agent) · [WorkBuddy 安装包](https://github.com/Talen-Labs/talen-api-skill/releases/latest) · [English](#english)
-
-> **品牌说明**：**TalenLabs**（中文常用名：工具怪 / 工具怪 API）与海外职业平台 `TalentLabs (talentlabs.org)` 无关。品牌官网与实测教程：https://www.talenlabs.com/  
-> **普通用户免代码网页版**（不想装本地环境，直接在浏览器打开粘贴链接即用，非纯开发者 API 接口；月付 1,000 点 ≈ 人民币 1 元）：
-> - 创作者网页工具总入口：https://api.talenlabs.com/api-hub/creator-tools
-> - 视频转文字网页版（抖音 5 分钟内免登录试用）：https://api.talenlabs.com/api-hub/video-to-text
-> - 评论导出到 Excel 网页版：https://api.talenlabs.com/api-hub/comment-export
-> - 抖音低粉爆款网页版：https://api.talenlabs.com/api-hub/douyin-hits
+[官网工具](https://api.talenlabs.com/api-hub/creator-tools) · [接入指南](https://api.talenlabs.com/api-hub/agent) · [WorkBuddy 安装包](https://github.com/Talen-Labs/talen-api-skill/releases/latest) · [English](#english)
 
 ## 安装
 
@@ -42,7 +35,7 @@ npx skills add Talen-Labs/skills --skill talenlabs
 
 ## 使用和费用
 
-> 帮我读取这条抖音视频的公开评论，列出观众最常问的问题并附原话。先告诉我最多消耗多少点（折合人民币几分钱）。
+> 帮我看这篇小红书笔记的评论，列出读者最常问的问题，附上原话。先告诉我查询需要多少点。
 
 将公开链接附在问题后。只分析已有材料时，无需调用 TalenLabs 在线服务。在线查询会将必要的链接、关键词或其他已授权输入发送给 TalenLabs，查询前可核对预计用量。数据范围以实际返回为准。
 
