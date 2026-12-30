@@ -49,6 +49,6 @@ Install the general TalenLabs skill or choose an individual skill from the table
 
 ## 版本来源
 
-此目录根据[主仓库的正式发行包](https://github.com/Talen-Labs/talen-api-skill/releases/tag/core-9e59cdedb7d8)自动更新。请在[主仓库](https://github.com/Talen-Labs/talen-api-skill)维护技能和共用脚本。这里提供 [MIT 许可](LICENSE)、[各技能版本与文件校验值](catalog.json)和[同步记录](https://github.com/Talen-Labs/skills/actions/workflows/sync.yml)。
+此目录根据[主仓库的正式发行包](https://github.com/Talen-Labs/talen-api-skill/releases/tag/core-a7ce5d4cbb3c)自动更新。请在[主仓库](https://github.com/Talen-Labs/talen-api-skill)维护技能和共用脚本。这里提供 [MIT 许可](LICENSE)、[各技能版本与文件校验值](catalog.json)和[同步记录](https://github.com/Talen-Labs/skills/actions/workflows/sync.yml)。
 
-来源提交 [`9e59cdedb7d8`](https://github.com/Talen-Labs/talen-api-skill/commit/9e59cdedb7d80758830df5d69f55de263dab4f62) · 客户端 SHA-256 `e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f`
+来源提交 [`a7ce5d4cbb3c`](https://github.com/Talen-Labs/talen-api-skill/commit/a7ce5d4cbb3cb37152a60fd2ee3aab10cd414e57) · 客户端 SHA-256 `e22c7bfe83a12dae139291b009e367283a280b62770a2b167dd799e5421f6f4f`
